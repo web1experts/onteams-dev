@@ -47,7 +47,7 @@ function MemberSignUp() {
         paramsObject[key] = value;
     });
 
-    const [ fields, setFields ] = useState({ email: paramsObject?.member_email, password: '', name: ''});
+    const [ fields, setFields ] = useState({ email: "", password: '', name: ''});
     const [ errors, setErrors ] = useState({ email:'', password: '', name: '' });
 
 
